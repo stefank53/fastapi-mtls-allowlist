@@ -46,7 +46,7 @@ from uvicorn.protocols.http.httptools_impl import HttpToolsProtocol
 #
 # The first 64 hex characters of that output are what go in this dict.
 ALLOWED_CLIENT_FINGERPRINTS: dict[str, str] = {
-    "09306b97828e45eb47ec73a627ea360bcf9aa0006523e8906cee94cd3c0df912": "client1",
+    "REPLACE_WITH_OUTPUT_OF_SECTION_3_1": "client1",
 }
 
 
